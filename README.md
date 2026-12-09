@@ -1,4 +1,4 @@
-# Book template 1.15.1
+# Book template 1.16.0
 
 A starting point for an independent handbook repository. Copy this directory into a new repository,
 then replace the identifiers and content. The copy is owned by the book; the hub does not update it
@@ -8,8 +8,15 @@ in place.
 covers creating the repository from the template, the one-time repository settings, the Initialize
 book workflow, the first release and the catalog listing request, with no prior knowledge assumed.
 
-The template pins toolkit `0.22.1` and standard profile `1.1.0`. It contains no copied toolkit source
+The template pins toolkit `0.23.0` and standard profile `1.1.0`. It contains no copied toolkit source
 and never imports a parent hub checkout.
+
+## Reading the book on GitHub
+
+From toolkit 0.23.0, every final release also replaces the repository's `read` branch with the
+GitHub edition: one Markdown file per manuscript file with its figures, callouts as GitHub alerts and
+working cross-references, starting at the branch's `README.md`. Link it from the book's README as
+`https://github.com/<owner>/<repo>/tree/read`. The branch is generated; never edit it.
 
 ## What is included
 
@@ -23,7 +30,7 @@ and never imports a parent hub checkout.
 | `Makefile` | `check`, `build` and `full` targets |
 | `LICENSE`, `LICENSE-CODE`, `NOTICE.md` | Licensing and attribution |
 | `AGENTS.md` | Book-owned contributor rules |
-| `.github/workflows/` | `ci.yml` (fast checks), `release.yml` (guarded release and Pages), `initialize-book.yml` (one-time identity rewrite) |
+| `.github/workflows/` | `ci.yml` (fast checks), `release.yml` (guarded release and Pages), `initialize-book.yml` (one-time identity rewrite), `template-release.yml` (tags the template mirror; does nothing in a book) |
 | `.github/ISSUE_TEMPLATE/` | Plain-language forms for a content correction and a content proposal |
 | `.github/scripts/initialize_book.py` | Book-owned bootstrap rewrite used by `initialize-book.yml` |
 | `.gitignore` | Ignores build output, Quarto caches, Python caches and virtualenvs |
