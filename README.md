@@ -1,4 +1,4 @@
-# Book template 1.26.3
+# Book template 1.27.0
 
 A starting point for an independent handbook repository. Copy this directory into a new repository,
 then replace the identifiers and content. The copy is owned by the book; HandbookForge does not
@@ -8,7 +8,7 @@ update it in place.
 covers creating the repository from the template, the one-time repository settings, the Initialize
 book workflow, the first release and the catalog listing request, with no prior knowledge assumed.
 
-The template pins HandbookForge toolkit `0.36.0` and standard profile `1.1.0`. It contains no copied
+The template pins HandbookForge toolkit `0.39.0` and standard profile `1.1.0`. It contains no copied
 toolkit source and never imports a parent HandbookForge checkout.
 
 ## Reading the book on GitHub
@@ -99,12 +99,13 @@ make full
 
 `make build` requires a clean git commit, Quarto `1.11.9`, Poppler `pdfinfo` and qpdf 11 or later. It validates every
 chapter against the profile, renders a single-file Markdown edition and renders HTML, Typst/PDF and
-DOCX once with `--no-execute`, inspects the payloads and atomically creates a seven-file directory in
+DOCX and EPUB once with `--no-execute`, inspects the payloads and atomically creates an eight-file directory in
 `../dist`:
 
 - `book-html.zip`
 - `book.pdf`
 - `book.docx`
+- `book.epub`
 - `book.md`
 - `book-source.zip`
 - `publication-manifest.json`
